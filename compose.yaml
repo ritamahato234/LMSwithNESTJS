@@ -1,0 +1,12 @@
+services:
+  mongo:
+    image: mongo
+    container_name: lms-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - lms_mongodb_data:/data/db
+    restart: always
+
+volumes:
+  lms_mongodb_data:
